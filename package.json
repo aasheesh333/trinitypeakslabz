@@ -1,0 +1,10 @@
+{
+  "name": "trinity-peaks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trinity Peaks Peptides — research peptide catalogue for Trinidad & Tobago",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "npx --yes serve . -l 4173"
+  }
+}

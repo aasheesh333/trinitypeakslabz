@@ -1,0 +1,385 @@
+[
+  {
+    "slug": "retatrutide",
+    "name": "Retatrutide",
+    "category": "Metabolic Research",
+    "categorySlug": "metabolic",
+    "sizes": [
+      "10mg"
+    ],
+    "form": "Sterile lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C. Refrigerate after reconstitution.",
+    "tagline": "A triple-agonist peptide for metabolic research.",
+    "description": "Retatrutide is an advanced triple-agonist peptide engineered to target GIP, GLP-1 and glucagon receptors simultaneously, supporting comprehensive metabolic research and weight-management studies. It is supplied as a sterile, lyophilized powder in a sealed glass vial, requiring reconstitution before use.",
+    "notes": "Studied for its simultaneous activity across three incretin and metabolic receptor pathways. Supplied as a single-use sealed vial with tamper-evident cap.",
+    "featured": true,
+    "coa": null,
+    "price": {
+      "ttd": 900,
+      "usd": null
+    }
+  },
+  {
+    "slug": "tirzepatide",
+    "name": "Tirzepatide",
+    "category": "Metabolic Research",
+    "categorySlug": "metabolic",
+    "sizes": [
+      "10mg"
+    ],
+    "form": "Sterile lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C. Refrigerate after reconstitution.",
+    "tagline": "A dual GIP/GLP-1 agonist for metabolic studies.",
+    "description": "Tirzepatide is a dual GIP and GLP-1 receptor agonist researched for regulating blood sugar levels, improving insulin sensitivity and supporting metabolic weight-management research. It is supplied as a pure lyophilized powder in a sterile, vacuum-sealed glass vial.",
+    "notes": "A dual-receptor analogue used in comparative studies of incretin signalling. Each vial is vacuum-sealed to protect peptide stability in transit.",
+    "featured": true,
+    "coa": "/assets/coa/tirzepatide-coa.pdf",
+    "coaMeta": {
+      "batch": "NZ6840QF",
+      "purity": "99.58%",
+      "doc": "SLP-COA-2410"
+    },
+    "price": {
+      "ttd": 900,
+      "usd": null
+    }
+  },
+  {
+    "slug": "bpc-157",
+    "name": "BPC-157",
+    "category": "Recovery Research",
+    "categorySlug": "recovery",
+    "sizes": [
+      "10mg"
+    ],
+    "form": "Sterile lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C. Refrigerate after reconstitution.",
+    "tagline": "A pentadecapeptide for tissue-repair research.",
+    "description": "BPC-157 is a synthetic pentadecapeptide derived from a protective gastric protein, widely researched for tendon, ligament, muscle and gut tissue repair models. It is packaged as a sterile, freeze-dried lyophilized powder inside a sealed glass vial.",
+    "notes": "One of the most widely referenced repair peptides in preclinical literature. Supplied as a stable freeze-dried cake for reconstitution.",
+    "featured": true,
+    "coa": "/assets/coa/bpc-157-coa.pdf",
+    "coaMeta": {
+      "batch": "WF6207GD",
+      "purity": "99.77%",
+      "doc": "SLP-COA-2433"
+    },
+    "price": {
+      "ttd": 500,
+      "usd": null
+    }
+  },
+  {
+    "slug": "ghk-cu",
+    "name": "GHK-Cu",
+    "category": "Skin & Matrix Research",
+    "categorySlug": "skin",
+    "sizes": [
+      "100mg"
+    ],
+    "form": "Blue lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C, protected from light. Refrigerate after reconstitution.",
+    "tagline": "A copper peptide complex for matrix research.",
+    "description": "GHK-Cu is a naturally occurring copper peptide complex studied extensively for its role in skin regeneration, collagen synthesis, wound healing and anti-inflammatory support. It is packaged as a distinctive blue lyophilized powder in a sterile glass vial, sealed for stability.",
+    "notes": "The copper-bound tripeptide is recognised by its blue colour. Keep protected from light to preserve complex stability.",
+    "featured": true,
+    "coa": "/assets/coa/ghk-cu-coa.pdf",
+    "coaMeta": {
+      "batch": "XZ3947LH",
+      "purity": "99.68%",
+      "doc": "SLP-COA-2421"
+    },
+    "price": {
+      "ttd": 550,
+      "usd": null
+    }
+  },
+  {
+    "slug": "tesamorelin",
+    "name": "Tesamorelin",
+    "category": "Growth & Hormone Research",
+    "categorySlug": "growth",
+    "sizes": [
+      "10mg"
+    ],
+    "form": "Vacuum-sealed lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C. Refrigerate after reconstitution.",
+    "tagline": "A GHRH analogue for endocrine research.",
+    "description": "Tesamorelin is a synthetic growth hormone-releasing hormone analogue studied for its role in stimulating natural pituitary growth hormone production, supporting visceral fat reduction and metabolic balance research. It is packaged as a vacuum-sealed lyophilized powder inside a sterile multi-dose glass vial to ensure maximum stability.",
+    "notes": "A stabilised GHRH analogue used in studies of pituitary signalling and visceral adipose tissue. Multi-dose vial format.",
+    "featured": false,
+    "coa": null,
+    "price": {
+      "ttd": 850,
+      "usd": null
+    }
+  },
+  {
+    "slug": "mots-c",
+    "name": "MOTS-c",
+    "category": "Cellular & Mitochondrial Research",
+    "categorySlug": "cellular",
+    "sizes": [
+      "40mg"
+    ],
+    "form": "Sterile lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C. Cold-chain protected. Refrigerate after reconstitution.",
+    "tagline": "A mitochondrial peptide for energy research.",
+    "description": "MOTS-c is a mitochondrial-derived peptide recognised for its role in regulating cellular energy metabolism, enhancing insulin sensitivity and supporting physical endurance and metabolic homeostasis research. It is delivered in a protective sealed glass vial containing freeze-dried lyophilized powder, designed for cold-chain preservation.",
+    "notes": "Studied as a mitochondrial signalling peptide with roles in metabolic homeostasis. Cold-chain packaging protects the lyophilized cake.",
+    "featured": false,
+    "coa": "/assets/coa/mots-c-coa.pdf",
+    "coaMeta": {
+      "batch": "AN6360YG",
+      "purity": "99.74%",
+      "doc": "SLP-COA-2419"
+    },
+    "price": {
+      "ttd": 850,
+      "usd": null
+    }
+  },
+  {
+    "slug": "ipamorelin",
+    "name": "Ipamorelin",
+    "category": "Growth & Hormone Research",
+    "categorySlug": "growth",
+    "sizes": [
+      "10mg"
+    ],
+    "form": "Sterile lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C. Refrigerate after reconstitution.",
+    "tagline": "A selective GH secretagogue for research.",
+    "description": "Ipamorelin is a selective growth hormone secretagogue and ghrelin receptor agonist valued in research for promoting clean, natural pulses of growth hormone without significantly impacting cortisol or prolactin levels. It is provided as a pure lyophilized powder inside a sterile, tamper-evident glass vial, ready for mixing.",
+    "notes": "A selective pentapeptide used in studies of GH pulse dynamics and ghrelin-receptor signalling.",
+    "featured": false,
+    "coa": "/assets/coa/ipamorelin-coa.pdf",
+    "coaMeta": {
+      "batch": "UT3213LO",
+      "purity": "99.71%",
+      "doc": "SLP-COA-2449"
+    },
+    "price": {
+      "ttd": 850,
+      "usd": null
+    }
+  },
+  {
+    "slug": "tb-500",
+    "name": "TB-500",
+    "category": "Recovery Research",
+    "categorySlug": "recovery",
+    "sizes": [
+      "10mg"
+    ],
+    "form": "Freeze-dried powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C. Refrigerate after reconstitution.",
+    "tagline": "A thymosin beta-4 fragment for repair studies.",
+    "description": "TB-500 is a synthetic fraction of the naturally occurring protein Thymosin Beta-4, widely researched for its properties in promoting tissue repair, reducing inflammation and accelerating muscle and tendon recovery models. It is housed in a sterile, airtight glass vial as a freeze-dried cake.",
+    "notes": "Used in preclinical models of cell migration and tissue remodelling. Supplied as a freeze-dried cake in a sealed vial.",
+    "featured": false,
+    "coa": "/assets/coa/tb-500-coa.pdf",
+    "coaMeta": {
+      "batch": "PY3719SY",
+      "purity": "99.69%",
+      "doc": "SLP-COA-2444"
+    },
+    "price": {
+      "ttd": 550,
+      "usd": null
+    }
+  },
+  {
+    "slug": "nad-plus",
+    "name": "NAD+",
+    "category": "Cellular & Mitochondrial Research",
+    "categorySlug": "cellular",
+    "sizes": [
+      "500mg"
+    ],
+    "form": "High-purity lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C, protected from light. Refrigerate after reconstitution.",
+    "tagline": "A coenzyme central to cellular energy research.",
+    "description": "NAD+ is an essential coenzyme found in every living cell, critical for mitochondrial energy production, DNA repair and cellular longevity research. Supplied as a high-purity lyophilized powder in a sealed sterile glass vial, requiring reconstitution before research use.",
+    "notes": "A core coenzyme in redox and sirtuin-pathway research. High-purity lyophilized format for laboratory reconstitution.",
+    "featured": false,
+    "coa": "/assets/coa/nad-plus-coa.pdf",
+    "coaMeta": {
+      "batch": "DZ8922XH",
+      "purity": "99.57%",
+      "doc": "SLP-COA-2461"
+    },
+    "price": {
+      "ttd": 500,
+      "usd": null
+    }
+  },
+  {
+    "slug": "semax",
+    "name": "Semax",
+    "category": "Cognitive & Neuro Research",
+    "categorySlug": "cognitive",
+    "sizes": [
+      "10mg"
+    ],
+    "form": "Sterile lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C, protected from light. Refrigerate after reconstitution.",
+    "tagline": "A synthetic heptapeptide for neuroprotective and cognitive research.",
+    "description": "Semax is a synthetic heptapeptide analogue derived from adrenocorticotropic hormone ACTH(4–10), studied extensively in preclinical neuroscience for BDNF expression, neuroprotection, focus and cellular stress-response models. Supplied as a sterile lyophilized powder inside a sealed glass vial.",
+    "notes": "Widely referenced in neurotrophic and cognitive-pathway research. Sealed lyophilized vial prepared for laboratory reconstitution.",
+    "featured": false,
+    "coa": null,
+    "price": {
+      "ttd": 600,
+      "usd": null
+    }
+  },
+  {
+    "slug": "ss-31",
+    "name": "SS-31",
+    "category": "Cellular & Mitochondrial Research",
+    "categorySlug": "cellular",
+    "sizes": [
+      "10mg"
+    ],
+    "form": "Sterile lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C, protected from light. Refrigerate after reconstitution.",
+    "tagline": "A mitochondrial peptide studied for membrane stability and cellular energetics.",
+    "description": "SS-31 is investigated for its role in supporting mitochondrial membrane stability and cellular energetics. The compound is studied for its potential to maintain cellular redox balance and optimize energy production within the cell, offering a research-focused approach to studying mitochondrial health.",
+    "notes": "Supplied as a sterile, lyophilized powder in a sealed glass vial for laboratory research.",
+    "featured": false,
+    "coa": null,
+    "price": {
+      "ttd": 750,
+      "usd": null
+    }
+  },
+  {
+    "slug": "glutathione",
+    "name": "Glutathione",
+    "category": "Cellular & Mitochondrial Research",
+    "categorySlug": "cellular",
+    "sizes": [
+      "1500mg"
+    ],
+    "form": "High-purity lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C, protected from light. Refrigerate after reconstitution.",
+    "tagline": "A primary intracellular antioxidant studied for cellular redox homeostasis.",
+    "description": "Glutathione is recognized as a primary intracellular antioxidant. In research models, it is evaluated for its function in neutralizing reactive oxygen species, thereby protecting cellular components from oxidative stress and supporting overall cellular redox homeostasis.",
+    "notes": "Supplied as a high-purity lyophilized powder in a sealed sterile glass vial for laboratory reconstitution.",
+    "featured": false,
+    "coa": null,
+    "price": {
+      "ttd": 750,
+      "usd": null
+    }
+  },
+  {
+    "slug": "epithalon",
+    "name": "Epithalon",
+    "category": "Cellular & Mitochondrial Research",
+    "categorySlug": "cellular",
+    "sizes": [
+      "10mg"
+    ],
+    "form": "Sterile lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C, protected from light. Refrigerate after reconstitution.",
+    "tagline": "A synthetic peptide evaluated in aging and telomere research models.",
+    "description": "Epitalon is a synthetic peptide evaluated for its role in aging and telomere research models. Studies investigate its potential influence on cellular longevity pathways, providing data on how structural variations in peptides may interact with biological regulatory mechanisms.",
+    "notes": "Supplied as a sterile, lyophilized powder in a sealed glass vial for laboratory research.",
+    "featured": false,
+    "coa": null,
+    "price": {
+      "ttd": 750,
+      "usd": null
+    }
+  },
+  {
+    "slug": "5-amino-1mq",
+    "name": "5-Amino-1MQ",
+    "category": "Metabolic Research",
+    "categorySlug": "metabolic",
+    "sizes": [
+      "10mg"
+    ],
+    "form": "Sterile lyophilized powder",
+    "purity": "99%+ (HPLC verified)",
+    "storage": "Store lyophilized at 2–8°C, protected from light. Refrigerate after reconstitution.",
+    "tagline": "Studied for NNMT inhibition and intracellular NAD+ metabolic homeostasis.",
+    "description": "5-amino-1MQ is studied for its specific activity in inhibiting niacinamide N-methyltransferase. By influencing this enzyme, research explores its potential to modulate intracellular pools of NAD+ and support metabolic energy homeostasis within cells.",
+    "notes": "Supplied as a sterile, lyophilized compound in a sealed glass vial for laboratory research.",
+    "featured": false,
+    "coa": null,
+    "price": {
+      "ttd": 475,
+      "usd": null
+    }
+  },
+  {
+    "slug": "bacteriostatic-water",
+    "name": "Bacteriostatic Water",
+    "category": "Reconstitution Supplies",
+    "categorySlug": "supplies",
+    "sizes": [
+      "3ml",
+      "10ml"
+    ],
+    "variants": [
+      {
+        "size": "3ml",
+        "ttd": 45
+      },
+      {
+        "size": "10ml",
+        "ttd": 95
+      }
+    ],
+    "form": "Sterile multi-dose solution",
+    "purity": "USP-grade, 0.9% benzyl alcohol",
+    "storage": "Store at room temperature, away from direct light. Do not freeze.",
+    "tagline": "Sterile water for safe peptide reconstitution.",
+    "description": "Bacteriostatic Water is sterile, non-pyrogenic water containing 0.9% benzyl alcohol as a bacteriostatic preservative, essential for safely reconstituting lyophilized peptides for multi-dose research applications. Available in sterile 3ml and 10ml sealed vials.",
+    "notes": "The standard reconstitution medium for lyophilized research peptides. Choose 3ml or 10ml sealed multi-dose vials.",
+    "featured": false,
+    "coa": null,
+    "price": {
+      "ttd": 45,
+      "ttdMax": 95,
+      "usd": null
+    }
+  },
+  {
+    "slug": "acetic-acid-water",
+    "name": "Acetic Acid Water",
+    "category": "Reconstitution Supplies",
+    "categorySlug": "supplies",
+    "sizes": [
+      "3ml"
+    ],
+    "form": "Sterile reconstitution solution",
+    "purity": "USP-grade, 0.6% acetic acid",
+    "storage": "Store at room temperature, away from direct light. Do not freeze.",
+    "tagline": "Sterile acetic acid solution for specialized peptide reconstitution.",
+    "description": "Acetic Acid Water is a sterile, mildly acidic aqueous solution formulated for reconstituting specific lyophilized research peptides that require an acidic pH for complete dissolution and stability. Supplied in a sealed sterile 3ml vial ready for laboratory use.",
+    "notes": "Formulated for laboratory protocols involving compounds that require acidic reconstitution media. Sealed sterile 3ml vial.",
+    "featured": false,
+    "coa": null,
+    "price": {
+      "ttd": 90,
+      "usd": null
+    }
+  }
+]
