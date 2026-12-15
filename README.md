@@ -2,7 +2,7 @@
 
 Static marketing + catalogue site for **Trinity Peaks**, a Trinidad & Tobago research-peptide supplier.
 
-**Live:** https://trinity-peaks.vercel.app
+**Live:** https://trinitypeakslabz.com
 
 ## Structure
 
@@ -37,11 +37,13 @@ node preview.mjs 4321   # http://localhost:4321
 
 ## Deploy
 
+The site runs on Coolify (Docker + Nginx) behind Cloudflare at **https://trinitypeakslabz.com**.
+
 ```bash
-vercel deploy --prod --yes --token <token>
+git push origin main
 ```
 
-`vercel.json` sets `cleanUrls` (so `/products` works, no `.html`), long-lived caching on `/assets`, and basic security headers.
+Then trigger **Redeploy** on the `trinity-peaks` application in Coolify. `Dockerfile` builds a static Nginx image and `nginx.conf` mirrors the clean URLs (`/products`, `/product/<slug>`), caching, and security headers.
 
 ## Design notes
 
