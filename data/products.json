@@ -14,7 +14,12 @@
     "description": "Retatrutide is an advanced triple-agonist peptide engineered to target GIP, GLP-1 and glucagon receptors simultaneously, supporting comprehensive metabolic research and weight-management studies. It is supplied as a sterile, lyophilized powder in a sealed glass vial, requiring reconstitution before use.",
     "notes": "Studied for its simultaneous activity across three incretin and metabolic receptor pathways. Supplied as a single-use sealed vial with tamper-evident cap.",
     "featured": true,
-    "coa": null,
+    "coa": "/assets/coa/retatrutide-coa.pdf",
+    "coaMeta": {
+      "batch": "Not stated",
+      "purity": "99.396%",
+      "doc": "JANOSHIK #251279"
+    },
     "price": {
       "ttd": 900,
       "usd": null
@@ -37,9 +42,9 @@
     "featured": true,
     "coa": "/assets/coa/tirzepatide-coa.pdf",
     "coaMeta": {
-      "batch": "NZ6840QF",
-      "purity": "99.58%",
-      "doc": "SLP-COA-2410"
+      "batch": "Not stated",
+      "purity": "99.142%",
+      "doc": "JANOSHIK #246161"
     },
     "price": {
       "ttd": 900,
@@ -113,7 +118,12 @@
     "description": "Tesamorelin is a synthetic growth hormone-releasing hormone analogue studied for its role in stimulating natural pituitary growth hormone production, supporting visceral fat reduction and metabolic balance research. It is packaged as a vacuum-sealed lyophilized powder inside a sterile multi-dose glass vial to ensure maximum stability.",
     "notes": "A stabilised GHRH analogue used in studies of pituitary signalling and visceral adipose tissue. Multi-dose vial format.",
     "featured": false,
-    "coa": null,
+    "coa": "/assets/coa/tesamorelin-coa.pdf",
+    "coaMeta": {
+      "batch": "TE10-0128",
+      "purity": "99.913%",
+      "doc": "JANOSHIK #104942"
+    },
     "price": {
       "ttd": 850,
       "usd": null
@@ -238,7 +248,12 @@
     "description": "Semax is a synthetic heptapeptide analogue derived from adrenocorticotropic hormone ACTH(4–10), studied extensively in preclinical neuroscience for BDNF expression, neuroprotection, focus and cellular stress-response models. Supplied as a sterile lyophilized powder inside a sealed glass vial.",
     "notes": "Widely referenced in neurotrophic and cognitive-pathway research. Sealed lyophilized vial prepared for laboratory reconstitution.",
     "featured": false,
-    "coa": null,
+    "coa": "/assets/coa/semax-coa.pdf",
+    "coaMeta": {
+      "batch": "PB-2026-SEX-9733",
+      "purity": "99.3%",
+      "doc": "KERUIHK-QC-EX9733"
+    },
     "price": {
       "ttd": 600,
       "usd": null
