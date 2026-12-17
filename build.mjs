@@ -565,7 +565,7 @@ const homeSchema = {
           name: "Do you provide certificates of analysis?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. Batch documentation and certificates of analysis are available on request. Ask us on WhatsApp and we'll share the details for the batch you're interested in.",
+            text: "Yes. The current batch Certificate of Analysis is published on each product page — open the compound and you'll find the batch number, HPLC purity and the COA document attached. If a document isn't listed for a batch yet, message us and we'll send it.",
           },
         },
         {
