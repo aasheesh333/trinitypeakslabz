@@ -299,7 +299,7 @@ function coaActions(p) {
   const arrow = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
   const waReq = `<a class="link-arrow" href="${waLink(`Hi Trinity Peaks, could you share the COA for ${p.name}?`)}" target="_blank" rel="noopener noreferrer">Request a COA ${arrow}</a>`;
   if (p.coa) {
-    return `<div class="coa-actions"><a class="btn btn--wa btn--sm" href="${esc(p.coa)}" target="_blank" rel="noopener noreferrer">View COA Report (PDF) ${arrow}</a>${waReq}</div>`;
+    return `<div class="coa-actions"><a class="btn btn--wa btn--sm" href="${esc(p.coa)}" target="_blank" rel="noopener noreferrer">View COA Report (PDF) ${arrow}</a></div>`;
   }
   return waReq;
 }

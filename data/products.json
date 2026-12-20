@@ -274,7 +274,12 @@
     "description": "SS-31 is investigated for its role in supporting mitochondrial membrane stability and cellular energetics. The compound is studied for its potential to maintain cellular redox balance and optimize energy production within the cell, offering a research-focused approach to studying mitochondrial health.",
     "notes": "Supplied as a sterile, lyophilized powder in a sealed glass vial for laboratory research.",
     "featured": false,
-    "coa": null,
+    "coa": "/assets/coa/ss-31-coa.pdf",
+    "coaMeta": {
+      "batch": "GF2819KG",
+      "purity": "99.77%",
+      "doc": "SLP-COA-2436"
+    },
     "price": {
       "ttd": 750,
       "usd": null
@@ -295,7 +300,12 @@
     "description": "Glutathione is recognized as a primary intracellular antioxidant. In research models, it is evaluated for its function in neutralizing reactive oxygen species, thereby protecting cellular components from oxidative stress and supporting overall cellular redox homeostasis.",
     "notes": "Supplied as a high-purity lyophilized powder in a sealed sterile glass vial for laboratory reconstitution.",
     "featured": false,
-    "coa": null,
+    "coa": "/assets/coa/glutathione-coa.pdf",
+    "coaMeta": {
+      "batch": "RU5171XK",
+      "purity": "99.53%",
+      "doc": "SLP-COA-2454"
+    },
     "price": {
       "ttd": 750,
       "usd": null
@@ -316,7 +326,12 @@
     "description": "Epitalon is a synthetic peptide evaluated for its role in aging and telomere research models. Studies investigate its potential influence on cellular longevity pathways, providing data on how structural variations in peptides may interact with biological regulatory mechanisms.",
     "notes": "Supplied as a sterile, lyophilized powder in a sealed glass vial for laboratory research.",
     "featured": false,
-    "coa": null,
+    "coa": "/assets/coa/epithalon-coa.pdf",
+    "coaMeta": {
+      "batch": "HR9576MY",
+      "purity": "99.80%",
+      "doc": "SLP-COA-2430"
+    },
     "price": {
       "ttd": 750,
       "usd": null
@@ -328,7 +343,7 @@
     "category": "Metabolic Research",
     "categorySlug": "metabolic",
     "sizes": [
-      "10mg"
+      "5mg"
     ],
     "form": "Sterile lyophilized powder",
     "purity": "99%+ (HPLC verified)",
@@ -337,9 +352,14 @@
     "description": "5-amino-1MQ is studied for its specific activity in inhibiting niacinamide N-methyltransferase. By influencing this enzyme, research explores its potential to modulate intracellular pools of NAD+ and support metabolic energy homeostasis within cells.",
     "notes": "Supplied as a sterile, lyophilized compound in a sealed glass vial for laboratory research.",
     "featured": false,
-    "coa": null,
+    "coa": "/assets/coa/5-amino-1mq-coa.pdf",
+    "coaMeta": {
+      "batch": "LT3081UL",
+      "purity": "99.58%",
+      "doc": "SLP-COA-2456"
+    },
     "price": {
-      "ttd": 475,
+      "ttd": 400,
       "usd": null
     }
   },
